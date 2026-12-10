@@ -8,7 +8,7 @@
 
 ## 2. Frontend: connection status page (apps/web)
 
-- [ ] 2.1 Create `apps/web` (Next.js App Router, TypeScript, ESLint, Vitest, React Testing Library) and `.env.example` with `NEXT_PUBLIC_API_URL`; verify `npm ci`, `npm run lint` and `npm run build` succeed
+- [x] 2.1 Create `apps/web` (Next.js App Router, TypeScript, ESLint, Vitest, React Testing Library) and `.env.example` with `NEXT_PUBLIC_API_URL`; verify `npm ci`, `npm run lint` and `npm run build` succeed
 - [ ] 2.2 Write tests for the home page with `fetch` mocked (healthy shows `ok`; network failure shows unreachable; non-2xx shows unreachable), see them fail, then implement `app/page.tsx`; verify `npm test` passes
 - [ ] 2.3 Document running the web app (`npm run dev`) and the env var in `README.md`; verify the commands run as written
 
