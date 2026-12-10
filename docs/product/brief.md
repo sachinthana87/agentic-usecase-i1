@@ -71,3 +71,4 @@ Thin, end-to-end slices, in order. Each becomes an OpenSpec change when we start
 | 2026-12-10 | Initial brief from inception |
 | 2026-12-10 | Increment 1 (walking skeleton) proposed and implemented on `feat/walking-skeleton` |
 | 2026-12-10 | Increment 1 merged and archived; specs `api-health` and `web-connection-status` now in `openspec/specs/` |
+| 2026-12-10 | Change `names-api` merged and archived: `GET /api/names` returns a fixed list (spec `names-list`); real first names published deliberately |
