@@ -57,7 +57,7 @@ Thin, end-to-end slices, in order. Each becomes an OpenSpec change when we start
 
 | # | Increment | Someone can… | Status |
 |---|---|---|---|
-| 1 | Walking skeleton | Start the API and the web app locally and see the page display a response from `GET /api/health` | In progress (change `walking-skeleton`) |
+| 1 | Walking skeleton | Start the API and the web app locally and see the page display a response from `GET /api/health` | Done (archived `2026-12-10-walking-skeleton`) |
 | 2 | Project CI | See lint and tests for both apps run on every pull request | Later |
 | 3 | First feature | Use the first real feature, once the product idea is decided (one read and one write endpoint) | Later |
 | 4 | Deploy to Google Cloud | Open the app at a public URL (needs the hosting and access decisions; each cloud step needs the user's go-ahead) | Later |
@@ -70,3 +70,4 @@ Thin, end-to-end slices, in order. Each becomes an OpenSpec change when we start
 |---|---|
 | 2026-12-10 | Initial brief from inception |
 | 2026-12-10 | Increment 1 (walking skeleton) proposed and implemented on `feat/walking-skeleton` |
+| 2026-12-10 | Increment 1 merged and archived; specs `api-health` and `web-connection-status` now in `openspec/specs/` |
