@@ -1,8 +1,8 @@
 {
-  "name": "my-project",
+  "name": "agentic-usecase-i1",
   "version": "0.1.0",
   "private": true,
-  "description": "<<REQUIRED: one-line project description; also rename \"name\">>",
+  "description": "Small web app: Next.js frontend and Python FastAPI backend, for Google Cloud",
   "type": "module",
   "engines": {
     "node": ">=22"

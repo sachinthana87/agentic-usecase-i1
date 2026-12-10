@@ -4,7 +4,7 @@ githubCopilot:
 
 # Project constraints for OpenSpec artifacts. Keep only what an agent cannot infer from the code.
 context: |
-  <<REQUIRED: product constraints every proposal, spec and design must respect (users, platforms, compliance, non-functional requirements).>>
+  Small web app: Next.js (TypeScript) frontend in apps/web and Python 3.12 FastAPI backend in apps/api, talking over JSON REST under /api. Target platform is Google Cloud (service not chosen yet). Single developer; no compliance requirements or sensitive data known. The product purpose is still open, so keep changes thin and do not assume a database or authentication.
 
 # framework:start
 # Managed by the agentic SDLC framework (docs/framework/decisions/0003-openspec-for-specs.md).

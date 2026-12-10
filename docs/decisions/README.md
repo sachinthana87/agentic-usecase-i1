@@ -19,3 +19,4 @@ Accepted ADR other than its status line.
 
 | ADR | Decision | Status |
 |---|---|---|
+| [0001](0001-stack-and-repository-layout.md) | Stack and repository layout | Accepted |
