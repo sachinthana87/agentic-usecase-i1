@@ -1,8 +1,7 @@
 # The product's own CI: build, lint and test. Project-owned; the framework's gates are in agentic-gates.yml.
 # Update this file in the same change whenever a change adds or changes a language, build, lint or test command.
 #
-# <<REQUIRED: replace the placeholder job below with this project's build, lint and test steps>>
-# Until the product has code, replace the marker line with "# TBD: " plus what will run here, and keep the placeholder job.
+# TBD: lint and tests for apps/web (Node 22) and apps/api (Python 3.12); the first increment (walking skeleton) adds them.
 #
 # Examples (delete what you don't need):
 #

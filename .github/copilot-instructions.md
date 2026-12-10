@@ -4,15 +4,17 @@
 
 ## Project
 
-<<REQUIRED: what this project is, in two or three sentences, and who uses it.>>
+A small web app: a Next.js frontend and a Python (FastAPI) backend talking over JSON REST, intended to run on Google Cloud. Built and used by one developer for now; what the app does is not decided yet (see `docs/product/brief.md`).
 
 ### Stack and commands
 
-<<REQUIRED: languages, frameworks and runtime versions; the exact commands to install, build, run, lint and test.>>
+TBD: no app code yet. Planned: Next.js with TypeScript in `apps/web` (Node 22) and Python 3.12 with FastAPI in `apps/api`. The first increment (walking skeleton) defines the exact install, run, lint and test commands and records them here. For now only `npm install` and `npm run check` (framework gates) apply.
 
 ### Conventions
 
-<<REQUIRED: code layout, naming, error handling, testing conventions, and anything an agent cannot infer from the code. Delete what doesn't apply.>>
+- Layout: `apps/web` (frontend), `apps/api` (backend); see ADR 0001.
+- The frontend reaches the backend only through REST endpoints under `/api`; the base URL comes from `NEXT_PUBLIC_API_URL`.
+- Do not assume a database or authentication until an ADR adds one.
 
 <!-- framework:start -->
 <!-- Managed by the agentic SDLC framework. Do not edit in a project; it is replaced on framework upgrade. -->
