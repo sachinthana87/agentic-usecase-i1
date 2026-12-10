@@ -12,4 +12,35 @@ npm install
 npm run check
 ```
 
-TBD: the app does not exist yet. The first increment (walking skeleton) will document how to run the web app and the API locally.
+### Run the API (`apps/api`)
+
+Requires Python 3.12.
+
+```bash
+cd apps/api
+python3.12 -m venv .venv            # or: uv venv --python 3.12 .venv
+.venv/bin/pip install -e ".[dev]"   # or: uv pip install --python .venv/bin/python -e ".[dev]"
+.venv/bin/uvicorn app.main:app --reload --port 8000
+curl localhost:8000/api/health      # {"status":"ok"}
+```
+
+Set `WEB_ORIGINS` (comma-separated) to change which web origins may call the API; the default is
+`http://localhost:3000`.
+
+Test and lint: `.venv/bin/pytest` and `.venv/bin/ruff check .`
+
+### Run the web app (`apps/web`)
+
+Requires Node 22 or later. Start the API first (above), then:
+
+```bash
+cd apps/web
+npm ci
+cp .env.example .env.local   # optional: the API URL defaults to http://localhost:8000
+npm run dev                  # http://localhost:3000
+```
+
+The page shows "Backend is healthy" when it can reach the API, and "Backend is unreachable" when it cannot.
+`NEXT_PUBLIC_API_URL` sets the API base URL; it is visible in the browser, so never put a secret in it.
+
+Test, lint and build: `npm test`, `npm run lint` and `npm run build`.

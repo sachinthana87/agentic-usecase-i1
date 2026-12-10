@@ -6,7 +6,17 @@ A small web app: a Next.js frontend and a Python (FastAPI) backend talking over 
 
 ### Stack and commands
 
-TBD: no app code yet. Planned: Next.js with TypeScript in `apps/web` (Node 22) and Python 3.12 with FastAPI in `apps/api`. The first increment (walking skeleton) defines the exact install, run, lint and test commands and records them here. For now only `npm install` and `npm run check` (framework gates) apply.
+Next.js (TypeScript, App Router) in `apps/web` on Node 22+; Python 3.12 with FastAPI in `apps/api`. Run each command from the app's folder.
+
+| | `apps/api` | `apps/web` |
+|---|---|---|
+| Install | `python3.12 -m venv .venv && .venv/bin/pip install -e ".[dev]"` (or `uv venv --python 3.12 .venv` and `uv pip install --python .venv/bin/python -e ".[dev]"`) | `npm ci` |
+| Run | `.venv/bin/uvicorn app.main:app --reload --port 8000` | `npm run dev` (http://localhost:3000) |
+| Lint | `.venv/bin/ruff check .` | `npm run lint` |
+| Test | `.venv/bin/pytest` | `npm test` |
+| Build | n/a | `npm run build` |
+
+At the repo root, `npm run check` runs the framework gates only; the product's own checks run in `.github/workflows/project-ci.yml`.
 
 ### Conventions
 
