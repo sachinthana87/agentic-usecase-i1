@@ -1,0 +1,27 @@
+{
+  "name": "my-project",
+  "version": "0.1.0",
+  "private": true,
+  "description": "<<REQUIRED: one-line project description; also rename \"name\">>",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "spec:validate": "openspec validate --all --strict --no-interactive",
+    "spec:archived": "openspec validate --archived --no-interactive",
+    "agents:sync": "node scripts/sync-agents-md.mjs",
+    "agents:check": "node scripts/check-agents-md.mjs",
+    "skills:sync": "node scripts/sync-skills.mjs",
+    "skills:check": "node scripts/check-skills.mjs",
+    "adrs:check": "node scripts/check-adrs.mjs",
+    "placeholders:check": "node scripts/check-placeholders.mjs",
+    "check": "npm run agents:check && npm run skills:check && npm run adrs:check && npm run spec:validate && npm run placeholders:check"
+  },
+  "devDependencies": {
+    "@fission-ai/openspec": "2.3.0"
+  },
+  "overrides": {
+    "tar": "^8.1.5"
+  }
+}

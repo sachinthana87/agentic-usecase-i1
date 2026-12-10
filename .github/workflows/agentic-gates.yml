@@ -1,0 +1,68 @@
+# Framework CI gates (docs/framework/decisions/0005-ci-as-enforcer.md). Framework-managed: don't edit in a project.
+# The product's own build, lint and tests live in project-ci.yml, which the project owns.
+# Make every job a required status check on main via branch protection.
+name: agentic-gates
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited, labeled, unlabeled]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: agentic-gates-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  OPENSPEC_TELEMETRY: "0"
+
+jobs:
+  framework:
+    name: agents-md · skills · adrs · openspec · placeholders
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: AGENTS.md is the single instruction source
+        run: npm run agents:check
+      - name: Skills valid and mirrors in sync
+        run: npm run skills:check
+      - name: OpenSpec changes and specs valid (strict)
+        run: npm run spec:validate
+      - name: Archived changes have all tasks done
+        run: npm run spec:archived
+      - name: No high or critical dependency vulnerabilities
+        run: npm audit --audit-level=high
+      - name: ADR lifecycle matches framework status
+        run: npm run adrs:check
+      - name: Required project documents are filled in
+        run: npm run placeholders:check
+
+  spec-link:
+    name: spec-link · accepted ADRs
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Code changes are backed by an OpenSpec change
+        env:
+          BASE_REF: origin/${{ github.base_ref }}
+          PR_BODY: ${{ github.event.pull_request.body }}
+          PR_LABELS: ${{ join(github.event.pull_request.labels.*.name, ',') }}
+        run: node scripts/check-spec-link.mjs
+      - name: Accepted ADRs are not rewritten
+        env:
+          BASE_REF: origin/${{ github.base_ref }}
+        run: node scripts/check-adrs.mjs

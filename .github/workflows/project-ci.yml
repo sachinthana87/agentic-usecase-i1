@@ -1,0 +1,39 @@
+# The product's own CI: build, lint and test. Project-owned; the framework's gates are in agentic-gates.yml.
+# Update this file in the same change whenever a change adds or changes a language, build, lint or test command.
+#
+# <<REQUIRED: replace the placeholder job below with this project's build, lint and test steps>>
+# Until the product has code, replace the marker line with "# TBD: " plus what will run here, and keep the placeholder job.
+#
+# Examples (delete what you don't need):
+#
+#   web:                                   api:
+#     runs-on: ubuntu-latest                 runs-on: ubuntu-latest
+#     defaults: { run: { working-directory: apps/web } }
+#     steps:                                 defaults: { run: { working-directory: apps/api } }
+#       - uses: actions/checkout@v4          steps:
+#       - uses: actions/setup-node@v4          - uses: actions/checkout@v4
+#         with: { node-version: 22 }           - uses: actions/setup-python@v5
+#       - run: npm ci                            with: { python-version: "3.12" }
+#       - run: npm run lint                    - run: pip install -e ".[dev]"
+#       - run: npm test                        - run: pytest
+#       - run: npm run build
+name: project-ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: project-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  placeholder:
+    name: project ci (not defined yet)
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "::warning::project-ci.yml has no product build or tests yet."

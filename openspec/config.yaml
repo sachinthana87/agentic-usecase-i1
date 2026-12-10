@@ -1,0 +1,41 @@
+schema: spec-driven
+githubCopilot:
+  cloudAgent: false
+
+# Project constraints for OpenSpec artifacts. Keep only what an agent cannot infer from the code.
+context: |
+  <<REQUIRED: product constraints every proposal, spec and design must respect (users, platforms, compliance, non-functional requirements).>>
+
+# framework:start
+# Managed by the agentic SDLC framework (docs/framework/decisions/0003-openspec-for-specs.md).
+# Do not edit in a project; it is replaced on framework upgrade.
+rules:
+  proposal:
+    - Always include an "Out of scope" list
+    - State how success is verified (tests, metrics or a manual check)
+  specs:
+    - Every requirement has at least one scenario that can be turned into an automated test
+  design:
+    - Link any ADR the design depends on; propose a new ADR for a hard-to-reverse choice
+    - Name the security and data-privacy considerations, or state that there are none
+  tasks:
+    - Each implementation task is small enough for one focused session and names its tests
+    - Write tests before the code they cover
+    - If the change adds or changes a language, build, lint or test command, include a task to update .github/workflows/project-ci.yml so CI runs it
+    - End with tasks for running npm run check, self review (sdlc-code-review, sdlc-security-review) and docs updates
+    - Mark any task that creates, changes or deletes cloud resources, applies infrastructure, deploys or changes access permissions with "(needs human go-ahead)", and do it only after the user confirms that run
+
+operations:
+  apply:
+    guidance:
+      - Do not start until a human has approved the proposal
+      - Work on the change's branch, never main; commit after each completed task
+      - Follow the sdlc-tdd-implementation skill for each task
+      - Stop before any task marked "(needs human go-ahead)" and ask; planning and dry runs (e.g. terraform plan) are fine
+      - Tick tasks off in tasks.md as they are completed, not in a batch at the end
+      - Run npm run check before reporting the change as implemented
+  archive:
+    guidance:
+      - Archive only after the PR is merged
+      - Summarize which specs changed so release notes can reference them
+# framework:end
