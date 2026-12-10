@@ -1,6 +1,12 @@
+import pytest
 from fastapi.testclient import TestClient
 
 from app.main import create_app
+
+
+@pytest.fixture(autouse=True)
+def _no_web_origins_env(monkeypatch):
+    monkeypatch.delenv("WEB_ORIGINS", raising=False)
 
 
 def client(origins: str | None = None) -> TestClient:
