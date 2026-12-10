@@ -4,7 +4,7 @@
 
 - [x] 1.1 Create `apps/api` with `pyproject.toml` (FastAPI, uvicorn, pytest, httpx, ruff), `.gitignore` for `.venv`; verify `pip install -e ".[dev]"` succeeds in a fresh virtualenv on Python 3.12
 - [x] 1.2 Write tests for `GET /api/health` (200, `status` is `ok`) and CORS (allowed default origin; unlisted origin gets no allow-origin header), see them fail, then implement `app/main.py` with `WEB_ORIGINS`; verify `pytest` and `ruff check` pass
-- [ ] 1.3 Document running the API (`uvicorn app.main:app --reload --port 8000`) in `README.md` and verify `curl localhost:8000/api/health` returns `{"status":"ok"}` when run as written
+- [x] 1.3 Document running the API (`uvicorn app.main:app --reload --port 8000`) in `README.md` and verify `curl localhost:8000/api/health` returns `{"status":"ok"}` when run as written
 
 ## 2. Frontend: connection status page (apps/web)
 
