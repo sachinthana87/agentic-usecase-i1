@@ -1,6 +1,6 @@
 # Product brief: agentic-usecase-i1
 
-- Status: Draft
+- Status: Approved (by Sachin Senevirathna, 2026-12-10)
 - Last updated: 2026-12-10
 
 A living document: it changes as we learn. The current state of the product is in `openspec/specs/`; this brief
@@ -63,7 +63,7 @@ Thin, end-to-end slices, in order. Each becomes an OpenSpec change when we start
 | 4 | Deploy to Google Cloud | Open the app at a public URL (needs the hosting and access decisions; each cloud step needs the user's go-ahead) | Later |
 
 ## Decisions
-- [ADR 0001: Stack and repository layout](../decisions/0001-stack-and-repository-layout.md) (Proposed)
+- [ADR 0001: Stack and repository layout](../decisions/0001-stack-and-repository-layout.md) (Accepted)
 
 ## Changes
 | Date | What changed and why |

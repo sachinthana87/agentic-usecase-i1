@@ -1,6 +1,6 @@
 # 0001. Stack and repository layout
 
-- Status: Proposed
+- Status: Accepted (approved by Sachin Senevirathna, 2026-12-10)
 - Date: 2026-12-10
 
 ## Context
