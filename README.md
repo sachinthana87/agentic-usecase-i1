@@ -28,3 +28,19 @@ Set `WEB_ORIGINS` (comma-separated) to change which web origins may call the API
 `http://localhost:3000`.
 
 Test and lint: `.venv/bin/pytest` and `.venv/bin/ruff check .`
+
+### Run the web app (`apps/web`)
+
+Requires Node 22 or later. Start the API first (above), then:
+
+```bash
+cd apps/web
+npm ci
+cp .env.example .env.local   # optional: the API URL defaults to http://localhost:8000
+npm run dev                  # http://localhost:3000
+```
+
+The page shows "Backend is healthy" when it can reach the API, and "Backend is unreachable" when it cannot.
+`NEXT_PUBLIC_API_URL` sets the API base URL; it is visible in the browser, so never put a secret in it.
+
+Test, lint and build: `npm test`, `npm run lint` and `npm run build`.
