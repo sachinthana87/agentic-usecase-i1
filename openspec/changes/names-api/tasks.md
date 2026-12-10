@@ -8,8 +8,8 @@
 
 ## 2. Wrap-up
 
-- [ ] 2.1 Run `npm run check` and the API and web test, lint and build commands; verify all pass
-- [ ] 2.2 Self review with `sdlc-code-review` and `sdlc-security-review` and fix findings; verify no open findings remain
+- [x] 2.1 Run `npm run check` and the API and web test, lint and build commands; verify all pass
+- [x] 2.2 Self review with `sdlc-code-review` and `sdlc-security-review` and fix findings; verify no open findings remain
 
 ## Workflow follow-up
 
