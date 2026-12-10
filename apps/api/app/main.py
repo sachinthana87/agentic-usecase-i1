@@ -4,6 +4,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 DEFAULT_WEB_ORIGINS = "http://localhost:3000"
+NAMES = ["Sachin", "Jenny"]
 
 
 def parse_origins(raw: str) -> list[str]:
@@ -23,6 +24,10 @@ def create_app(web_origins: str | None = None) -> FastAPI:
     @app.get("/api/health")
     def health() -> dict[str, str]:
         return {"status": "ok"}
+
+    @app.get("/api/names")
+    def names() -> list[str]:
+        return list(NAMES)
 
     return app
 

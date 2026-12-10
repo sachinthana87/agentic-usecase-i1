@@ -3,7 +3,7 @@
 ## 1. Names endpoint (apps/api)
 
 - [x] 1.1 Write tests in `apps/api/tests/test_names.py` for `GET /api/names` (200, exact array `["Sachin", "Jenny"]` in order, `application/json`, CORS for the default origin and none for an unlisted origin) and see them fail; verify `pytest` reports the failures for the missing route
-- [ ] 1.2 Implement the route in `apps/api/app/main.py` (constant list, returns a copy); verify `pytest` and `ruff check .` pass in `apps/api`
+- [x] 1.2 Implement the route in `apps/api/app/main.py` (constant list, returns a copy); verify `pytest` and `ruff check .` pass in `apps/api`
 - [ ] 1.3 Document `GET /api/names` in the "Run the API" section of `README.md`; verify that `curl localhost:8000/api/names` against a running API prints `["Sachin","Jenny"]` as documented
 
 ## 2. Wrap-up
