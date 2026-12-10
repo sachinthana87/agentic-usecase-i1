@@ -18,7 +18,7 @@
 - [x] 3.2 Update `.github/workflows/project-ci.yml` with `api` and `web` jobs per the design, replacing the placeholder job; verify the workflow YAML is valid and each job's commands pass locally
 - [x] 3.3 Replace the TBD in `AGENTS.md` "Stack and commands" with the real install, run, lint and test commands, run `npm run agents:sync`, and update the brief's increment 1 status; verify `npm run agents:check` passes
 - [x] 3.4 Run `npm run check` and verify it passes
-- [ ] 3.5 Self review with `sdlc-code-review` and `sdlc-security-review` and fix findings; verify no open findings remain
+- [x] 3.5 Self review with `sdlc-code-review` and `sdlc-security-review` and fix findings; verify no open findings remain
 
 ## Workflow follow-up
 
