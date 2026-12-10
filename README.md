@@ -24,6 +24,13 @@ python3.12 -m venv .venv            # or: uv venv --python 3.12 .venv
 curl localhost:8000/api/health      # {"status":"ok"}
 ```
 
+Endpoints:
+
+| Endpoint | Returns |
+|---|---|
+| `GET /api/health` | `{"status":"ok"}` |
+| `GET /api/names` | `["Sachin","Jenny"]` (a fixed list) |
+
 Set `WEB_ORIGINS` (comma-separated) to change which web origins may call the API; the default is
 `http://localhost:3000`.
 
