@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
-
-const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000";
+import { API_URL } from "./api";
+import NamesTable from "./names-table";
 
 type Status = { state: "loading" } | { state: "healthy"; status: string } | { state: "unreachable" };
 
@@ -41,6 +41,7 @@ export default function Home() {
       {status.state === "unreachable" && (
         <p>Backend is unreachable. Is the API running at {API_URL}?</p>
       )}
+      <NamesTable />
     </main>
   );
 }
