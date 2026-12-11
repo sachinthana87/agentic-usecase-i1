@@ -8,6 +8,6 @@
 
 ## 2. Verification
 
-- [ ] 2.1 Run `npm run lint`, `npm test` and `npm run build` in `apps/web`, and `npm run check` at the repo root. Verify: all exit 0.
+- [x] 2.1 Run `npm run lint`, `npm test` and `npm run build` in `apps/web`, and `npm run check` at the repo root. Verify: all exit 0.
 - [ ] 2.2 Start the API and the web app and open http://localhost:3000. Verify: the table shows Sachin and Jenny, and stopping the API shows the error message instead.
 - [ ] 2.3 Run `sdlc-code-review` and `sdlc-security-review` on the diff. Verify: no unresolved findings.
