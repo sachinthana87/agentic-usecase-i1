@@ -1,0 +1,74 @@
+# Framework-managed (ADR 0008). Field labels match .agents/skills/sdlc-intake/references/issue-body.md,
+# so issues written by hand and by the intake agent read the same way. Adding the factory:go label approves work.
+name: Feature, change or bug (software factory)
+description: A ready-to-build request with testable acceptance criteria
+title: "<imperative summary, under 70 characters>"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill this in so the work can be built and verified without further questions.
+        Tip: ask your coding agent to run intake (`sdlc-intake`); it will ask the questions and create this issue for you.
+        Never put secrets or personal data here.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: One sentence. What will someone be able to do, or what will be fixed?
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - Feature
+        - Bug
+        - Change to existing behaviour
+        - Maintenance
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Who needs this and why. For a bug, what happens, what should happen, and how to reproduce it.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Observable and testable, one per line.
+      value: |
+        - [ ] **<short name>**: Given <context>, when <action>, then <observable result>.
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope
+      description: What this deliberately does not do.
+    validations:
+      required: true
+  - type: textarea
+    id: assumptions
+    attributes:
+      label: Assumptions
+  - type: textarea
+    id: open-questions
+    attributes:
+      label: Open questions
+      description: Must be empty before the work starts.
+  - type: textarea
+    id: risk
+    attributes:
+      label: Risk
+      description: "Low, Medium or High, and one line on what could break (data, auth, infrastructure, CI, dependencies)."
+    validations:
+      required: true
+  - type: textarea
+    id: related
+    attributes:
+      label: Related
+      description: Product brief increment, specs, ADRs, other issues.

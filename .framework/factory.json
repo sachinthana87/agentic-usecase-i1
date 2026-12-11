@@ -1,0 +1,13 @@
+{
+  "$comment": "Software factory settings (docs/framework/decisions/0008-software-factory.md). Project-owned. tracker: none (factory off, interactive flow only) or github (intake creates GitHub issues). autonomy: L0 = draft PRs only (the only level supported so far). trustedAuthors: GitHub users whose issues the factory may work on. limits: per-run caps used by the factory orchestrator. Checked by npm run factory:check.",
+  "tracker": "none",
+  "autonomy": "L0",
+  "trustedAuthors": [],
+  "limits": {
+    "maxAttempts": 3,
+    "maxFixLoops": 5,
+    "maxReviewLoops": 3,
+    "maxMinutesPerRun": 120,
+    "maxCostUsdPerRun": 20
+  }
+}

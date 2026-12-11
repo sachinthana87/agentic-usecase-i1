@@ -29,6 +29,7 @@ metadata:
 <1–3 sentences: what changes for users or systems, and why.>
 
 OpenSpec: <change-id>
+Closes #<issue>   <!-- only when the work came from a tracker issue (sdlc-intake) -->
 
 ## Changes
 - <notable change>

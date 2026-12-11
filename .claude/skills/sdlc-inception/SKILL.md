@@ -50,7 +50,9 @@ make every assumption visible, and leave a trail that later steps can build on.
 6. **Fill in the project placeholders** (`<<REQUIRED: …>>` markers) in the project section of `AGENTS.md`,
    `README.md`, the `context` in `openspec/config.yaml`, `package.json` (`name`, `description`) and
    `docs/decisions/0000-*.md` and `.github/workflows/project-ci.yml`, using only what is Known or Assumed.
-   (Product CI usually stays `TBD:` at inception; the first increment that adds code fills it in.) If something genuinely isn't known yet, replace
+   (Product CI usually stays `TBD:` at inception; the first increment that adds code fills it in.)
+   If the user wants work tracked as GitHub issues (the software factory, ADR 0008), set `tracker` to `github` in
+   `.framework/factory.json` and offer to run `npm run factory:labels` (ask first: it changes the GitHub repo). If something genuinely isn't known yet, replace
    the marker with `TBD: <question>` and list it under **Open** in the brief. Never just delete a marker.
    Don't touch anything between `framework:start` and `framework:end`, and don't repeat framework rules (approvals,
    cloud safety, checks) in project documents: they already apply everywhere. After editing `AGENTS.md`, run
