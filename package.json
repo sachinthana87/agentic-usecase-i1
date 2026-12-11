@@ -16,7 +16,9 @@
     "skills:check": "node scripts/check-skills.mjs",
     "adrs:check": "node scripts/check-adrs.mjs",
     "placeholders:check": "node scripts/check-placeholders.mjs",
-    "check": "npm run agents:check && npm run skills:check && npm run adrs:check && npm run spec:validate && npm run placeholders:check"
+    "factory:check": "node scripts/check-factory-config.mjs",
+    "factory:labels": "node scripts/factory/labels.mjs",
+    "check": "npm run agents:check && npm run skills:check && npm run adrs:check && npm run spec:validate && npm run placeholders:check && npm run factory:check"
   },
   "devDependencies": {
     "@fission-ai/openspec": "2.3.0"

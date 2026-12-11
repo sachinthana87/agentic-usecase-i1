@@ -44,3 +44,5 @@ Option 1.
   (placeholders filled, specs valid, PRs linked to changes).
 - Skill descriptions are part of the routing and must be written as triggers ("Use when…").
 - We test routing by running the dummy use case's prompts in fresh sessions in each harness.
+- [ADR 0008](0008-software-factory.md) extends this for unattended delivery: intake stays in the main agent's
+  conversation; the work after the issue runs in narrow role agents under a code-controlled orchestrator.

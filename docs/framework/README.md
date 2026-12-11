@@ -44,6 +44,7 @@ See [ADR 0001](decisions/0001-layered-harness-agnostic-framework.md).
 | Phase | Who / what | Artifact | Gate |
 |---|---|---|---|
 | Inception | `sdlc-inception` (via the "Start here" router) | `docs/product/brief.md`, Proposed ADRs, filled placeholders | **Human approves brief** |
+| Intake (factory on) | `sdlc-intake` | GitHub issue with acceptance criteria | **Human adds `factory:go`** |
 | Discover | `openspec-explore` | (conversation, notes) | none |
 | Specify & plan | `openspec-propose` | `openspec/changes/<id>/` | **Human approves proposal** |
 | Design decisions | `sdlc-architecture-decision` | `docs/decisions/NNNN-*.md` | Human accepts ADR |
@@ -67,6 +68,8 @@ Re-run `npx openspec update` after upgrading OpenSpec, then `npm run skills:sync
 1. Protect `main`: require PR review and the `agentic-gates` and `project-ci` checks.
 2. Create the `no-spec` label and limit who can apply it.
 3. Add the company Skills Factory source (pending, see ADR 0004).
+4. Software factory (optional, ADR 0008): set `tracker` in `.framework/factory.json`, run `npm run factory:labels`,
+   and limit who can add the `factory:go` label (it approves work).
 
 ## Reusing the framework in another project
 

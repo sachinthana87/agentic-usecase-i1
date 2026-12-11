@@ -3,7 +3,7 @@
   "name": "agentic-sdlc",
   "version": "0.1.0",
   "status": "draft",
-  "exportedAt": "2026-12-10T04:03:37.020Z",
+  "exportedAt": "2026-12-11T20:06:38.649Z",
   "placeholderGate": "error",
   "rules": [
     {
@@ -31,7 +31,8 @@
         "openspec/changes/archive/.gitkeep",
         "docs/decisions/README.md",
         "docs/decisions/0000-*.md",
-        ".github/workflows/project-ci.yml"
+        ".github/workflows/project-ci.yml",
+        ".framework/factory.json"
       ]
     },
     {
@@ -40,7 +41,8 @@
         ".agents/skills/**",
         "scripts/**",
         ".github/workflows/agentic-gates.yml",
-        "docs/framework/**"
+        "docs/framework/**",
+        ".github/ISSUE_TEMPLATE/factory-*.yml"
       ]
     }
   ]

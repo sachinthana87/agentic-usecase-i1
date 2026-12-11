@@ -28,3 +28,4 @@ Only a human moves an ADR from `Proposed` to `Accepted`.
 | [0005](0005-ci-as-enforcer.md) | Enforcement | CI is the enforcer, not prompts | Proposed |
 | [0006](0006-reuse-and-export.md) | Reuse | One working repo + ownership manifest + export; CLI later | Proposed |
 | [0007](0007-conversation-ownership-and-routing.md) | Routing | The harness's agent owns the conversation; AGENTS.md routes by repo state; skills supply the role | Proposed |
+| [0008](0008-software-factory.md) | Delivery | Software factory: interactive intake to an issue, then an unattended, code-controlled loop; safe outputs; autonomy levels | Proposed |
