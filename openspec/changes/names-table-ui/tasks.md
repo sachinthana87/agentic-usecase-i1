@@ -4,7 +4,7 @@
 
 - [x] 1.1 Write failing tests in `apps/web/__tests__/` for each `names-table` scenario (rows in order, empty list, loading, network failure, non-2xx, non-string-array body, names/health independence). Verify: `npm test` in `apps/web` fails only on the new tests.
 - [x] 1.2 Implement the `NamesTable` component and render it from the home page, sharing the API base URL constant. Verify: the new tests pass and the existing health tests still pass (`npm test`).
-- [ ] 1.3 Document the names table in the web section of `README.md`. Verify: the README describes what the page shows and mentions it needs the API running.
+- [x] 1.3 Document the names table in the web section of `README.md`. Verify: the README describes what the page shows and mentions it needs the API running.
 
 ## 2. Verification
 

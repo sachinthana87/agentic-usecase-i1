@@ -48,6 +48,9 @@ npm run dev                  # http://localhost:3000
 ```
 
 The page shows "Backend is healthy" when it can reach the API, and "Backend is unreachable" when it cannot.
+Below that, a table lists the names returned by `GET /api/names` (one row per name). It shows "Loading names…" while
+waiting, "There are no names." for an empty list, and "The names could not be loaded." if the request fails; the API
+must be running for the table to fill. The table and the health message work independently.
 `NEXT_PUBLIC_API_URL` sets the API base URL; it is visible in the browser, so never put a secret in it.
 
 Test, lint and build: `npm test`, `npm run lint` and `npm run build`.
