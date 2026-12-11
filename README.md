@@ -12,6 +12,15 @@ npm install
 npm run check
 ```
 
+### Run both apps for testing
+
+```bash
+./run-local.sh        # sets up what is missing, starts API (:8000) and web (:3000); Ctrl+C stops both
+```
+
+Override ports with `API_PORT` and `WEB_PORT`. Needs Node 22+ and `uv` or `python3.12`. The two sections below
+describe running each app on its own.
+
 ### Run the API (`apps/api`)
 
 Requires Python 3.12.
